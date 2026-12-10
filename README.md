@@ -15,10 +15,9 @@
  | (x) (-) (+)                     ~/about.txt                                 |
  |-----------------------------------------------------------------------------|
  |                                                                             |
- | Hi, I'm Gabriel Seiji, from Dourados - MS, Brazil.                          |
- | I study Information Systems at UEMS and speak advanced English.             |
- | Right now I'm building Oruri, a macOS dictation app in SwiftUI,             |
- | and a CRM/ERP system. Always up for a new adventure.                        |
+ | Hi, I'm Gabriel Seiji, a full stack developer with B2 level English.        |
+ | I love building new things and learning about tech every single day.        |
+ | Always up for a new adventure.                                              |
  | -@dev-seiji                                                                 |
  |                                                                             |
  '-----------------------------------------------------------------------------'
