@@ -42,7 +42,7 @@
 <p>
   <a href="https://www.linkedin.com/in/gabriel-seiji-hoji-soares-6360593ab/"><img src="./imgs/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="60" height="60"></a
   ><a href="https://github.com/dev-seiji"><img src="./imgs/icons/github.svg" alt="GitHub" title="GitHub" width="60" height="60"></a
-  ><a href="https://www.instagram.com/gabrielseiji_/"><img src="./imgs/icons/instagram.svg" alt="Instagram" title="Instagram" width="60" height="60"></a>
+  ><a href="https://www.instagram.com/dev_seiji/"><img src="./imgs/icons/instagram.svg" alt="Instagram" title="Instagram" width="60" height="60"></a>
 </p>
 
 ```text
